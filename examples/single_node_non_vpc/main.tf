@@ -5,7 +5,7 @@ provider "aws" {
   region = local.region
 }
 locals {
-  region      = "eu-west-1"
+  region      = "ca-central-1"
   name        = "es"
   environment = "test"
 }
